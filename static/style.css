@@ -1,0 +1,357 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7fa;
+    color: #4b3941;
+}
+
+
+/* ---------------- NAVBAR ---------------- */
+
+header {
+    background-color: #e9a6b8;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #6d4553;
+}
+
+
+/* ---------------- HERO ---------------- */
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    background: linear-gradient(
+        135deg,
+        #fff1f5,
+        #f9dce5
+    );
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.small-title {
+    color: #c8758c;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #7d4d5d;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 260px;
+    height: 260px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background-color: #f5b8c8;
+
+    font-size: 100px;
+
+    box-shadow: 0 15px 30px rgba(120, 70, 90, 0.15);
+}
+
+
+/* ---------------- BOTON ---------------- */
+
+.boton {
+    display: inline-block;
+    padding: 13px 25px;
+
+    background-color: #d8849d;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #b96681;
+}
+
+
+/* ---------------- INFORMACION ---------------- */
+
+.informacion {
+    max-width: 900px;
+    margin: auto;
+    padding: 70px 20px;
+
+    text-align: center;
+}
+
+.informacion h2,
+.tipos h2 {
+    color: #7d4d5d;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.informacion p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* ---------------- CARDS ---------------- */
+
+.tipos {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+
+    padding: 30px 20px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(100, 50, 70, 0.10);
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.icono {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #c36d86;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+
+/* ---------------- PAGINA CONSEJOS ---------------- */
+
+.titulo-pagina {
+    text-align: center;
+
+    padding: 80px 20px 50px;
+
+    background-color: #fce8ee;
+}
+
+.titulo-pagina h1 {
+    font-size: 42px;
+}
+
+.titulo-pagina p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* ---------------- CONSEJOS ---------------- */
+
+.consejos {
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 60px 20px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.consejo {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border-left: 6px solid #e5a1b4;
+
+    box-shadow:
+        0 8px 20px
+        rgba(100, 50, 70, 0.08);
+}
+
+.consejo span {
+    color: #d17c94;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+.consejo h2 {
+    color: #7d4d5d;
+
+    margin: 12px 0;
+}
+
+.consejo p {
+    line-height: 1.7;
+}
+
+
+/* ---------------- FRASE ---------------- */
+
+.frase {
+    text-align: center;
+
+    padding: 70px 20px;
+
+    background-color: #f8d6e0;
+}
+
+.frase h2 {
+    color: #7d4d5d;
+
+    margin-bottom: 15px;
+}
+
+.frase p {
+    margin-bottom: 25px;
+}
+
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+    background-color: #d8849d;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 800px) {
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 40px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .consejos {
+        grid-template-columns:
+            1fr;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    nav {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .cards {
+        grid-template-columns:
+            1fr;
+    }
+
+    .hero-image {
+        width: 200px;
+        height: 200px;
+
+        font-size: 70px;
+    }
+
+}

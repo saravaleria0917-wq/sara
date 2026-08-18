@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundo Makeup</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">💄 Mundo Makeup</div>
+
+            <div class="menu">
+                <a href="/">Inicio</a>
+                <a href="/consejos">Consejos</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+                <p class="small-title">BIENVENIDA A</p>
+
+                <h1>El maravilloso mundo del maquillaje ✨</h1>
+
+                <p>
+                    Descubre información sencilla sobre maquillaje,
+                    sus diferentes estilos y algunos consejos para
+                    cuidar tu piel y utilizar tus productos.
+                </p>
+
+                <a href="/consejos" class="boton">
+                    Ver consejos
+                </a>
+            </div>
+
+            <div class="hero-image">
+                💄
+            </div>
+
+        </section>
+
+
+        <section class="informacion">
+
+            <h2>¿Qué es el maquillaje?</h2>
+
+            <p>
+                El maquillaje comprende diferentes productos cosméticos
+                que pueden utilizarse para expresar creatividad,
+                resaltar características y crear diferentes estilos.
+                Lo más importante es utilizar los productos de manera
+                responsable y mantener una buena higiene.
+            </p>
+
+        </section>
+
+
+        <section class="tipos">
+
+            <h2>Tipos de maquillaje</h2>
+
+            <div class="cards">
+
+                {% for maquillaje in maquillajes %}
+
+                <div class="card">
+
+                    <div class="icono">💋</div>
+
+                    <h3>{{ maquillaje.nombre }}</h3>
+
+                    <p>{{ maquillaje.descripcion }}</p>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>💗 Mundo Makeup | Información sobre maquillaje</p>
+
+    </footer>
+
+</body>
+</html>
